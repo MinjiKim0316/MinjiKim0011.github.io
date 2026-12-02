@@ -313,8 +313,8 @@ footer {
   color: #fff;
   letter-spacing: 1px;
 }
-.nf-login input[type=text],
-.nf-login input[type=password] {
+.nf-login input[type=email],
+.nf-login input[type=text] {
   background-color: #333;
   padding: 15px;
   border-radius: 5px;

@@ -142,9 +142,9 @@ nav a:hover {
   margin-top: -5px;
 }
 #cn-signin-email,
-#cn-signin-password,
+#cn-signin-number,
 #cn-register-email,
-#cn-register-password,
+#cn-register-number,
 #cn-register-first,
 #cn-register-last {
   width: 425px;
@@ -154,7 +154,7 @@ nav a:hover {
   margin-top: 32px;
   font-size: 15px;
 }
-#cn-signin-password {
+#cn-signin-number {
   padding-top: 10px;
 }
 .cn-signin,
@@ -202,16 +202,16 @@ nav a:hover {
   color:rgb(124, 123, 123);
 }
 #cn-signin-email,
-#cn-signin-password,
+#cn-signin-number,
 .cn-signin,
 .cn-signin-b,
 #cn-register-email,
-#cn-register-password,
+#cn-register-number,
 #cn-register-first,
 #cn-register-last {
   display: block;
 }
-#cn-register-password {
+#cn-register-number {
   margin-bottom: 40px;
 }
 .cn-register-em  {
