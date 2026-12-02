@@ -6,7 +6,7 @@ import styles from './TodoList.module.css';
 export default function TodoList({filter}) {
   const [todos, setTodos] = useState(() => readTodosFromLocalStorage());
   const handleAdd = (todo) => setTodos([...todos, todo]);
-  const handleUpdate = (updated) => setTodos(todos, map((t) => (t.id === updated.id ? updated : t)));
+  const handleUpdate = (updated) => setTodos(todos.map((t) => (t.id === updated.id ? updated : t)));
   const handleDelete = (deleted) => setTodos(todos.filter((t) => t.id !== deleted.id));
 
   useEffect(() => {
@@ -33,8 +33,8 @@ export default function TodoList({filter}) {
 }
 
 function readTodosFromLocalStorage() {
-  const todos =localStorage.getItem('todos');
-  todos ? JSON.parse(todos) : [];
+  const todos = localStorage.getItem('todos');
+  return todos ? JSON.parse(todos) : [];
 }
 
 function getFilteredItems(todos, filter) {

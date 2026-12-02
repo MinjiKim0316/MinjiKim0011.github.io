@@ -6,7 +6,7 @@ import { Children, createContext } from "react";
 const darkModeContext = createContext();
 
 
-export function darkModeProvider({Children}) {
+export function DarkModeProvider({Children}) {
   const [darkMode, setDarkMode] = useState(false);
   const toggleDarkMode = () => {
     setDarkMode(!darkMode);

@@ -10,7 +10,7 @@ export default function AddTodo({ onAdd }) {
     if (text.trim().length === 0) {
       return;
     }
-    onAdd({id: 'basic', text, status: 'active'});
+    onAdd({id: uuidv4(), text, status: 'active'});
     setText('');
   };
   return (
