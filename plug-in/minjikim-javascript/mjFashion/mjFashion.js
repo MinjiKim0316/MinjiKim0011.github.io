@@ -1,9 +1,9 @@
 // Section : icon-user
 let windowObjectReference = null; 
 
-function openRequestedPopup(url, chanelUser) {
+function openRequestedPopup(url, mjFashionUser) {
   if(windowObjectReference == null || windowObjectReference.closed) {
-    windowObjectReference = window.open("/chanel_user/chanel_user.html", chanel-user, "popup");
+    windowObjectReference = window.open("/mjFashion_user/mjFashion_user.html", chanel-user, "popup");
   } else {
     windowObjectReference.focus();
   };
