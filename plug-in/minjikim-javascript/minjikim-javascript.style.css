@@ -37,6 +37,7 @@ a {
   width: 1200px;
   margin: auto;
   margin-top: 50px;
+  padding-top: 130px;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -112,7 +113,8 @@ a {
   .javascript-projects {
     width: 100%;
     margin: auto;
-    margin-top: 50px;
+    margin-top: 20px;
+    padding-top: 30px;
     flex-direction: column;
     flex-wrap: wrap;
     justify-content: center;
