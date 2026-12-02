@@ -16,9 +16,10 @@
     /* border: 1px solid #000; */
   }
   .chanel_logo {
-    margin-top: 10px;
-    transform: translateX(120%);
+    margin-top: 5px;
+    transform: translateX(130%);
     width: 28%;
+    height: 35px;
     /* border: 1px solid green; */
   }
   .cn-icon {
@@ -36,7 +37,7 @@
   .cn-icon .search {}
   .cn-icon .user {}
   .cn-icon .bag {
-    margin-right: 65px;
+    margin-right: 38px;
   }
 
   /* ### Section : Nav ### */

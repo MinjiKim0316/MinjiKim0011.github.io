@@ -32,14 +32,14 @@ header {
 .nf-logo {
   float: left;
   margin-left: -20px;
-  margin-top: 0;
+  margin-top: 20px;
 }
 .nf-logo img {
-  width: 170px;
+  width: 220px;
 }
 .nf-signin {
   float: right;
-  margin-left: 1080px;
+  margin-left: 1020px;
   padding-top: 10px;
 }
 .nf-signin button {
