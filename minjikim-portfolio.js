@@ -91,6 +91,35 @@ function scrollIntoView(selector) {
   scrollTo.scrollIntoView({behavior: "smooth"});
 }
 
+// going back to the k-work section
+function openSection(sectionId){
+  document.querySelectorAll('.page-section').forEach((section) => 
+    section.style.display = "none"
+  );
+  document.getElementById(sectionId).style.display = "block";
+  history.replaceState(null, '', "#", + sectionId);
+}
+
+document.querySelectorAll('.k-work-link').forEach((link) => {
+  link.addEventListener('click', () => {
+    history.replaceState(null, '', '#k-work');
+  });
+});
+
+function returnToWork(){
+  const work = window.location.hash.replace('#', '');
+  if(work && document.getElementById(work)){
+    openSection(work)
+  } else {
+    openSection('home');
+  }
+}
+
+window.addEventListener('DOMContentLoaded', returnToWork)
+window.addEventListener('pageshow', returnToWork)
+
+
+
 const sectionIds = ['#k-home', '#k-about', '#k-skills', '#k-work', '#k-contact'];
 const sections = sectionIds.map(id => document.querySelector(id));
 const navItems = sectionIds.map(id => document.querySelector(`[data-link="${id}"]`));
