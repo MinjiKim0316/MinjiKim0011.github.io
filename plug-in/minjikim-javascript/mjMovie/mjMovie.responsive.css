@@ -8,19 +8,19 @@
    /* ############## Section : header ############## */
   header {
     padding: 25px 10px;
-  }
-  .nf-logo {
-    float: left;
-    margin-left: 10px;
-    margin-top: 0px;
+    display: flex;
+    justify-content: space-between;
   }
   .nf-logo img {
     width: 100px;
   }
+  .nf-logo {
+    margin-left: 10px;
+    margin-top: 0px;
+  }
   .nf-signin {
-    float: right;
-    margin-left: 255px;
-    padding-top: 5px;
+    margin-left: 275px;
+    padding-top: 3px;
   }
   .nf-signin button {
     background-color: rgb(230, 37, 11);
@@ -40,23 +40,27 @@
    /* ############## Section : heading ############## */
   .nf-heading {
     width: 100%;
-    position: absolute;
+    /*position: absolute;
     top: 50%;
     left: 60%;
-    transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
   }
   .nf-heading h1 {
     font-size: 28px;
     width: 298px;
     font-weight: 400;
     /* margin-left: 0; */
-    transform: translateX(-16%);
+    /*transform: translateX(-16%);*/
   }
   .nf-heading h5 {
     font-size: 16px;
     letter-spacing: 1px;
     width: 100%;
-    transform: translateX(-29%);
+    /*transform: translateX(-29%);*/
   }
   .nf-heading p {
     font-weight: 300;
@@ -65,7 +69,12 @@
     width: 70%;
     transform: translateX(9%);
   }
-  .getstarted {}
+  .getstarted {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
   .getstarted input[type=email], .getstarted button{
   height: 50px;
   outline: none;
@@ -75,21 +84,19 @@
   }
   .nf-aside,
   .getstarted input[type=email] {
-    width: 70%;
     margin: auto;
     font-size: 15px;
-    transform: translateX(-12%);
+    /*transform: translateX(-12%);*/
   }
   .nf-started,
   .getstarted button {
-    width: 39%;
     background-color: rgb(230, 37, 11);
     color: #fff;
     font-size: 17px;
     cursor: pointer;
     font-weight: 300;
     margin-top: 15px;
-    transform: translateX(-20%);
+    /*transform: translateX(-20%);*/
   }
   /* ############## Section : nf-Enjoy, Download, Watch, Create ############## */
   .nf-enjoy, .nf-download, .nf-watch, .nf-create {
