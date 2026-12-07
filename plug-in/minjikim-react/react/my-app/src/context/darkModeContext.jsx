@@ -1,12 +1,12 @@
 import { useContext } from "react";
 import { useEffect } from "react";
 import { useState } from "react";
-import { Children, createContext } from "react";
+import { createContext } from "react";
 
 const darkModeContext = createContext();
 
 
-export function DarkModeProvider({Children}) {
+export function DarkModeProvider({children}) {
   const [darkMode, setDarkMode] = useState(false);
   const toggleDarkMode = () => {
     setDarkMode(!darkMode);
@@ -21,7 +21,7 @@ export function DarkModeProvider({Children}) {
     }, []);
     
   return (
-    <darkModeContext.Provider value={{darkMode, toggleDarkMode}}>{Children}</darkModeContext.Provider>
+    <darkModeContext.Provider value={{darkMode, toggleDarkMode}}>{children}</darkModeContext.Provider>
   ); 
 }
 
