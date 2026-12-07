@@ -92,30 +92,34 @@ function scrollIntoView(selector) {
 }
 
 // going back to the k-work section
-function openSection(sectionId){
-  document.querySelectorAll('.page-section').forEach((section) => 
-    section.style.display = "none"
-  );
-  document.getElementById(sectionId).style.display = "block";
-  history.replaceState(null, '', "#", + sectionId);
+if('scrollRestoration' in history){
+  history.scrollRestoration = 'manual';
 }
 
-document.querySelectorAll('.k-work-link').forEach((link) => {
+document.querySelectorAll('.k-work-projects a').forEach((link) => {
   link.addEventListener('click', () => {
+    sessionStorage.setItem('returnToWork', 'true');
     history.replaceState(null, '', '#k-work');
   });
 });
 
 function returnToWork(){
-  const work = window.location.hash.replace('#', '');
-  if(work && document.getElementById(work)){
-    openSection(work)
-  } else {
-    openSection('home');
+  const shouldReturn = window.location.hash === '#k-work' ||
+    sessionStorage.getItem('returnToWork') === 'true';
+
+  if(shouldReturn){
+    sessionStorage.removeItem('returnToWork');
+    const work = document.querySelector('#k-work');
+    if(work){
+      setTimeout(() => {
+        work.scrollIntoView({behavior: 'auto'})
+      }, 100);
+    }
   }
 }
 
 window.addEventListener('DOMContentLoaded', returnToWork)
+window.addEventListener('load', returnToWork)
 window.addEventListener('pageshow', returnToWork)
 
 
