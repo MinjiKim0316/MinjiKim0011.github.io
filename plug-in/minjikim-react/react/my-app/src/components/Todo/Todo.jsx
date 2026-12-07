@@ -20,8 +20,8 @@ export default function Todo({todo, onUpdate, onDelete}) {
       />
       <label htmlFor={id} className={styles.text}>{text}</label>
       <span className={styles.icon}>
-        <bottom onClick={handleDelete} className={styles.button}><FaTrashAlt/>
-        </bottom>
+        <botton onClick={handleDelete} className={styles.button}><FaTrashAlt/>
+        </botton>
       </span>
     </li>
   );

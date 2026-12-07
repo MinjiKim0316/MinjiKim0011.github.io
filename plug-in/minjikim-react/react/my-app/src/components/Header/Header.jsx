@@ -5,7 +5,7 @@ import { HiMoon, HiSun } from 'react-icons/hi';
 
 export default function Header({filters, filter, onFilterChange}) {
   const {darkMode, toggleDarkMode} = useDarkMode();
-  return <Header className={styles.header}>
+  return <header className={styles.header}>
     <button onClick={toggleDarkMode} className={styles.toggle}>
       {!darkMode && <HiMoon/>}
       {darkMode && <HiSun/>}
@@ -20,5 +20,5 @@ export default function Header({filters, filter, onFilterChange}) {
         </li>
       ))}
     </ul>
-  </Header>;
+  </header>;
 }
