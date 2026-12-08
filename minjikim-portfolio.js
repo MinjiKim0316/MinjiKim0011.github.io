@@ -2,11 +2,20 @@
 
 const navbar = document.querySelector('#k-navbar');
 const navbarHeight = navbar.getBoundingClientRect().height;
+const homeSection = document.querySelector('#k-home');
 document.addEventListener('scroll', () => {
   if(window.scrollY > navbarHeight) {
     navbar.classList.add('navbar--dark');
   } else {
     navbar.classList.remove('navbar--dark');
+  }
+
+  const homeBtn = homeSection ? homeSection.offsetHeight - navbarHeight : navbarHeight;
+  if(window.innerWidth <= 768 && window.scrollY > homeBtn){
+    navbar.classList.add('navbar--hidden');
+    navMenu.classList.remove('open');
+  } else {
+    navbar.classList.remove('navbar--hidden');
   }
 });
 

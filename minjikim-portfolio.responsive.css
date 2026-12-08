@@ -15,6 +15,9 @@
     align-items: flex-start;
     background-color: rgb(255, 147, 165);
   }
+  #k-navbar.navbar--hidden {
+    display: none;
+  }
   #k-navbar.navbar--dark {
     padding: 16px;
   }
