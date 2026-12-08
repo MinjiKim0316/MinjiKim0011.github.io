@@ -16,21 +16,21 @@
   }
   .nf-logo {
     margin-left: 0px;
-    margin-top: 0px;
-    padding-left: 20px;
+    margin-top: 10px;
+    padding-left: 50px;
     padding-top: 15px;
   }
   .nf-signin {
-    margin-left: 310px;
+    margin-left: 275px;
     margin-top: -75px;
     padding-top: 40px;
-    padding-right: 10px;
+    padding-right: 50px;
   }
   .nf-signin button {
     background-color: rgb(230, 37, 11);
     border: none;
     color: #fff;
-    padding: 5px 17px;
+    padding: 5px 15px;
     border-radius: 5px;
     text-transform: capitalize;
     cursor: pointer;
@@ -58,7 +58,7 @@
     width: 298px;
     font-weight: 400;
     /* margin-left: 0; */
-    transform: translateX(-14%);
+    transform: translateX(-12%);
   }
   .nf-heading h5 {
     font-size: 16px;
