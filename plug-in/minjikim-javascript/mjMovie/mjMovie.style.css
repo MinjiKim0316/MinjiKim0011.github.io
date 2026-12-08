@@ -27,20 +27,26 @@ header {
   padding: 10px 55px;
   position: absolute;
   width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
   z-index: 10;
 }
 .nf-logo {
-  float: left;
-  margin-left: -20px;
-  margin-top: 20px;
+  /*float: left;*/
+  margin-left: -10px;
+  margin-top: 30px;
+  padding-top: 15px;
 }
 .nf-logo img {
   width: 220px;
 }
 .nf-signin {
-  float: right;
-  margin-left: 1020px;
-  padding-top: 10px;
+  /*float: right;*/
+  margin-left: 1200px;
+  margin-top: -66px;
+  padding-right: -200px;
 }
 .nf-signin button {
   background-color: rgb(230, 37, 11);
@@ -84,6 +90,10 @@ section {
   left: 50%;
   transform: translate(-50%, -40%);
   text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
   width: 800px;
 }
 .nf-heading h1 {
@@ -91,7 +101,7 @@ section {
   line-height: 1.2em;
   margin: 0;
   width: 600px;
-  margin-left: 100px;
+  /*margin-left: 100px;*/
 }
 .nf-heading h5 {
   font-weight: 300;
@@ -99,7 +109,7 @@ section {
   font-size: 27px;
   letter-spacing: -1px;
   padding-top: 14px;
-  margin-left: 100px;
+  /*margin-left: 100px;*/
   width: 600px;
 
 }
