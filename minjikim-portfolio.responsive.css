@@ -179,14 +179,16 @@
   .skill-item2,
   .skill-item3,
   .skill-item4,
-  .skill-item5 {
+  .skill-item5,
+  .skill-item6 {
     width: 90%;
     height: auto;
   }
   .skill-item1,
   .skill-item2,
   .skill-item3,
-  .skill-item4 {
+  .skill-item4, 
+  .skill-item5 {
     border-bottom: 10px solid #fff;
   }
   .skillset-tools {
@@ -196,7 +198,6 @@
   }
   .tools-item1,
   .tools-item2,
-  .tools-item3,
   .etc-item {
     width: 90%;
   }

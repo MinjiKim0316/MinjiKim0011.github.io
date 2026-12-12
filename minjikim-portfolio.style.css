@@ -180,11 +180,12 @@ button {
   margin-top: 25px;
 }
 .k-about-ux-exp h3 {
-  margin-top: 12px;
+  margin-top: 20px;
   margin-bottom: 7px;
 }
 .k-about-ux-exp-content {
   text-align: center;
+  margin-bottom: 15px;
 }
 .k-about-ux-items {
   background-color: #fff;
@@ -282,7 +283,7 @@ button {
   color: #fff;
 }
 .k-skills-text {
-  width: 1000px;
+  width: 1200px;
   margin: auto;
   padding-bottom: 18px;
   font-size: 17px;
@@ -294,12 +295,12 @@ button {
   color: #222;
   margin: 20px 0;
   height: 458px;
-  width: 1200px;
+  width: 1300px;
   margin: auto;
   border-radius: 7px;
 }
 .skillset-left {
-  flex-basis: 70%;
+  flex-basis: 90%;
   flex-direction: column;
   background-color: #fff;
   border-radius: 2rem 0 0 2rem;
@@ -319,7 +320,8 @@ button {
 .skill-item2,
 .skill-item3,
 .skill-item4,
-.skill-item5 {
+.skill-item5,
+.skill-item6 {
   /* border: 1px solid #fff; */
   width: 145px;
   height: 370px;
@@ -332,21 +334,23 @@ button {
 .skill-css-title,
 .skill-javascript-title,
 .skill-react-title,
-.skill-swift-title {
+.skill-swift-title,
+.skill-nodejs-title {
   font-size: 12px;
 }
 .skill-html-description,
 .skill-css-description,
 .skill-javascript-description,
 .skill-react-description,
-.skill-swift-description {
+.skill-swift-description,
+.skill-nodejs-description {
   text-align: center;
   padding: 0px 12px;
   font-size: 15px;
   line-height: 1.4em;
 }
 .skillset-right {
-  flex-basis: 30%;
+  flex-basis: 26%;
 }
 .skillset-tools-title,
 .skillset-etc-title {
@@ -376,10 +380,9 @@ button {
 }
 .tools-item1,
 .tools-item2,
-.tools-item3,
 .etc-item {
   background-color: rgb(253, 237, 237);
-  width: 320px;
+  width: 280px;
   margin: auto;
   border-radius: 0.5rem;
 }
